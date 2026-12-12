@@ -1,6 +1,9 @@
 {
   "domain": "ht_nt5_extended",
   "name": "HT-NT5 Extended",
+  "categories": [
+    "media_entertainment.speakers_audio"
+  ],
   "codeowners": [
     "@phycodes7625"
   ],
