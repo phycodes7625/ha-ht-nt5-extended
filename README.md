@@ -2,7 +2,7 @@
 
 A small local custom integration for the **Sony HT-NT5** soundbar. It works **alongside** Home Assistant's built-in **Sony SongPal** integration, which continues to handle power, volume, source, and sound fields. HT-NT5 Extended exposes extra sound and system settings through Sony's local ScalarWebAPI.
 
-> **Home Assistant:** 2026.12 or newer. **Python dependency:** `python-songpal==0.16.2` (also used by the built-in SongPal integration).
+> **Home Assistant:** 2026.12 or newer. **Python dependency:** `python-songpal>=0.16.2` (also used by the built-in SongPal integration).
 
 ## Controls
 
@@ -29,6 +29,8 @@ The integration exposes a control only if the connected soundbar reports it:
 The integration is **local only**, polls settings every 10 seconds, and refreshes immediately after changes. It does not add a second SongPal notification WebSocket. The Sony soundbar must be reachable over the local network.
 
 ## Compatibility and version notes
+
+- **0.1.2:** Marketplace validation adjustments (manifest metadata, category, repository topics, and licensing); no behavior or entity ID changes.
 
 - **0.1.1:** Renamed an internal Sony setting-group attribute so it no longer conflicts with Home Assistant's core `Entity.group` property, which is scheduled to become strict in 2027.2. The integration domain and entity unique-ID format are unchanged; this should retain existing entities and automations. Also removed installation-specific IPs from published defaults and docs, and added Marketplace metadata.
 - **0.1.0:** Original standalone version.
