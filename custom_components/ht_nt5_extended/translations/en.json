@@ -1,0 +1,20 @@
+{
+  "title": "HT-NT5 Extended",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Sony HT-NT5",
+        "description": "Enter your Sony ScalarWebAPI endpoint (for example, http://192.168.1.100:10000/sony). Replace the example IP with your soundbar’s LAN IP.",
+        "data": {
+          "endpoint": "SongPal API endpoint"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the Sony SongPal API. Check the endpoint and make sure Network Standby is enabled."
+    },
+    "abort": {
+      "already_configured": "This soundbar is already configured."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "domain": "ht_nt5_extended",
+  "name": "HT-NT5 Extended",
+  "codeowners": [
+    "@phycodes7625"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/phycodes7625/ha-ht-nt5-extended",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "loggers": [
+    "songpal"
+  ],
+  "requirements": [
+    "python-songpal==0.16.2"
+  ],
+  "version": "0.1.1",
+  "issue_tracker": "https://github.com/phycodes7625/ha-ht-nt5-extended/issues"
+}
