@@ -8,12 +8,12 @@
   "documentation": "https://github.com/phycodes7625/ha-ht-nt5-extended",
   "integration_type": "device",
   "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/phycodes7625/ha-ht-nt5-extended/issues",
   "loggers": [
     "songpal"
   ],
   "requirements": [
-    "python-songpal==0.16.2"
+    "python-songpal>=0.16.2"
   ],
-  "version": "0.1.1",
-  "issue_tracker": "https://github.com/phycodes7625/ha-ht-nt5-extended/issues"
+  "version": "0.1.2"
 }
